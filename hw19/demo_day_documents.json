@@ -1,0 +1,47 @@
+[
+  {
+    "doc_id": "schedule",
+    "title": "Demo Day Schedule",
+    "source": "schedule.md",
+    "section": "Agenda",
+    "tenant": "bootcamp",
+    "access_level": "public",
+    "text": "Demo Day begins on Thursday at 09:00 with guest check-in at the main hall. Team presentations start at 10:00 in Room A. Each team has six minutes to present and four minutes for questions. A short break begins at 11:30. The feedback session starts at 13:00 in Room B. Visitors should keep their entry badges until the event ends."
+  },
+  {
+    "doc_id": "submission",
+    "title": "Slide Submission Guide",
+    "source": "submission.md",
+    "section": "Submission",
+    "tenant": "bootcamp",
+    "access_level": "public",
+    "text": "Each team must upload its slide deck as a PDF to the project portal by Wednesday 18:00. The file name should include the team ID. After uploading, check that the portal displays a confirmation message. If the portal reports an error, save a screenshot and contact the course support desk. Email attachments do not count as a completed submission."
+  },
+  {
+    "doc_id": "projector",
+    "title": "Projector Troubleshooting",
+    "source": "projector.md",
+    "section": "Equipment",
+    "tenant": "bootcamp",
+    "access_level": "public",
+    "text": "If the projector does not show the laptop screen, check the HDMI connection and select the correct input. If the display remains blank, ask the room assistant for another adapter. Teams should bring a local copy of their presentation. A projector problem does not change the slide submission deadline. Technical problems should be reported before the team presentation begins."
+  },
+  {
+    "doc_id": "visitor",
+    "title": "Visitor FAQ",
+    "source": "visitor.md",
+    "section": "Visitor information",
+    "tenant": "bootcamp",
+    "access_level": "public",
+    "text": "Visitors can attend the public project presentations without registration, but they must check in at the entrance. The feedback session is limited to student teams and mentors. Food and drinks are available outside Room A during the break. There is no parking reservation service. The information desk can explain where rooms are located, but it does not collect team slide decks."
+  },
+  {
+    "doc_id": "staff",
+    "title": "Staff Coordination Notes",
+    "source": "staff.md",
+    "section": "Internal planning",
+    "tenant": "bootcamp",
+    "access_level": "private",
+    "text": "Internal staff note for Demo Day. Judges meet at 08:30 in Room C. The evaluation worksheet reference is JURY-31. Mentors check the attendance list before the feedback session. Staff should report scoring disputes to the event coordinator. The private worksheet is not part of the public event guide."
+  }
+]
