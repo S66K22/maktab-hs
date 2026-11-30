@@ -1,0 +1,17 @@
+jupyterlab
+PyYAML
+python-frontmatter
+langchain-text-splitters
+qdrant-client
+qdrant-client[fastembed]
+langchain-qdrant
+langchain-huggingface
+langchain-openai
+sentence-transformers
+ipywidgets 
+jupyterlab_widgets
+pandas
+python-dotenv
+flashrank
+langchain-classic 
+langchain-community
